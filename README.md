@@ -56,6 +56,6 @@ License
 Distributed under the MIT License. See LICENSE for more information.
 
 Contact
-Your Name - Ranu Rajput
+Your Name - Aditya Sharma
 
 Project Link: https://github.com/yourusername/rx-cart
